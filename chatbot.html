@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='chatbot.css') }}">
+    <!-- Add marked.js for Markdown → HTML conversion -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar for previous chats -->
+        <div class="sidebar">
+            <h2>Previous Chats</h2>
+            <ul id="conversation-list"></ul>
+            <button id="new-chat-btn">+ New Chat</button>
+        </div>
+
+        <!-- Main chat area -->
+        <div class="main-chat">
+            <div class="chat-header"><h2>Career Advisor</h2></div>
+            <div id="chat-box" class="chat-box"></div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for chatbot -->
+    <script src="{{ url_for('static', filename='chatbot.js') }}"></script>
+</body>
+</html>
